@@ -1,0 +1,593 @@
+// Article detail data with medium-length content and matching images
+const articlesData = {
+    1: {
+        title: "10 Sustainable Living Tips for 2025",
+        category: "Eco Living",
+        author: "Emma Green",
+        authorTitle: "Sustainability Expert",
+        authorBio: "Emma has been writing about sustainable living for over 5 years, helping thousands reduce their environmental impact.",
+        authorAvatar: "https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop",
+        date: "January 28, 2025",
+        readTime: "8 min read",
+        views: 1250,
+        headerImage: "https://images.pexels.com/photos/4239031/pexels-photo-4239031.jpeg?auto=compress&cs=tinysrgb&w=1200&h=600&fit=crop",
+        content: `
+            <p class="article-lead">
+                In 2025, sustainable living has evolved from a niche lifestyle choice to a mainstream movement. With climate change accelerating and resources becoming scarcer, adopting eco-friendly practices isn't just trendy—it's essential. Here are 10 practical tips that will help you reduce your environmental footprint while enhancing your quality of life.
+            </p>
+
+            <div class="article-body">
+                <h2 id="section-1">1. Embrace the Zero-Waste Kitchen</h2>
+                <p>
+                    The kitchen is often the heart of waste production in our homes. Start by replacing single-use items with reusable alternatives. Invest in quality glass containers for food storage, beeswax wraps instead of plastic wrap, and reusable produce bags for grocery shopping. These simple swaps can eliminate hundreds of pounds of plastic waste annually.
+                </p>
+                
+                <figure class="article-image">
+                    <img src="https://images.pexels.com/photos/4259140/pexels-photo-4259140.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop" alt="Zero waste kitchen essentials">
+                    <figcaption>Essential items for a zero-waste kitchen setup</figcaption>
+                </figure>
+
+                <p>
+                    Composting is another game-changer. Whether you have a backyard or live in an apartment, there's a composting solution for you. Kitchen scraps that would otherwise end up in landfills can become nutrient-rich soil for plants. Many cities now offer composting programs, making it easier than ever to participate.
+                </p>
+
+                <h2 id="section-2">2. Master the Art of Conscious Consumption</h2>
+                <p>
+                    Before making any purchase, ask yourself three questions: Do I really need this? Can I borrow or buy it second-hand? Will this item last for years? This simple mental checklist can dramatically reduce impulse buying and help you invest in quality items that stand the test of time.
+                </p>
+
+                <div class="tip-box">
+                    <h4><i class="fas fa-lightbulb"></i> Pro Tip</h4>
+                    <p>Implement a 30-day waiting period for non-essential purchases. If you still want the item after a month, it's likely a worthwhile investment.</p>
+                </div>
+
+                <h2 id="section-3">3. Transform Your Home into an Energy-Efficient Haven</h2>
+                <p>
+                    Energy efficiency starts with understanding your consumption patterns. Smart thermostats can reduce heating and cooling costs by up to 23%. LED bulbs use 75% less energy than traditional incandescent bulbs and last 25 times longer. These upgrades pay for themselves through reduced utility bills while significantly lowering your carbon footprint.
+                </p>
+
+                <figure class="article-image">
+                    <img src="https://images.pexels.com/photos/8103093/pexels-photo-8103093.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop" alt="Smart home energy management">
+                    <figcaption>Smart home technology helps monitor and reduce energy consumption</figcaption>
+                </figure>
+
+                <h2 id="section-4">4. Revolutionize Your Transportation Habits</h2>
+                <p>
+                    Transportation accounts for nearly 30% of greenhouse gas emissions. Consider alternatives like biking, walking, or public transit for short trips. If you must drive, carpooling or investing in an electric or hybrid vehicle can make a significant difference. Many cities now offer bike-sharing programs and improved public transit infrastructure, making car-free living more feasible.
+                </p>
+
+                <div class="image-gallery">
+                    <figure class="article-image">
+                        <img src="https://images.pexels.com/photos/2920064/pexels-photo-2920064.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Electric bike commuting">
+                        <figcaption>Electric bikes make commuting eco-friendly and enjoyable</figcaption>
+                    </figure>
+                    <figure class="article-image">
+                        <img src="https://images.pexels.com/photos/808846/pexels-photo-808846.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Public transit">
+                        <figcaption>Modern public transit systems reduce individual carbon footprints</figcaption>
+                    </figure>
+                </div>
+
+                <h2 id="section-5">5. Create a Sustainable Wardrobe</h2>
+                <p>
+                    Fast fashion is one of the world's largest polluters. Building a sustainable wardrobe doesn't mean sacrificing style—it means being more intentional. Choose quality over quantity, shop second-hand, and support brands that prioritize ethical production. Learn basic mending skills to extend the life of your clothes.
+                </p>
+
+                <blockquote>
+                    "The most sustainable garment is the one already in your wardrobe. Before buying new, explore ways to refresh and repurpose what you already own."
+                </blockquote>
+
+                <h2 id="section-6">6. Grow Your Own Food</h2>
+                <p>
+                    Even in small spaces, you can grow herbs, vegetables, and fruits. Window boxes, vertical gardens, and container gardening make it possible to produce fresh food anywhere. Growing your own food reduces packaging waste, transportation emissions, and connects you with your food source.
+                </p>
+
+                <figure class="article-image">
+                    <img src="https://images.pexels.com/photos/7728879/pexels-photo-7728879.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop" alt="Urban gardening">
+                    <figcaption>Urban gardening brings fresh produce to any living space</figcaption>
+                </figure>
+
+                <h2 id="section-7">7. Choose Renewable Energy</h2>
+                <p>
+                    If possible, switch to a renewable energy provider or install solar panels. Many utility companies now offer green energy options at competitive prices. Community solar programs allow renters and those unable to install panels to benefit from solar energy.
+                </p>
+
+                <h2 id="section-8">8. Support Local and Sustainable Businesses</h2>
+                <p>
+                    Shopping locally reduces transportation emissions and supports your community's economy. Farmers' markets offer fresh, seasonal produce with minimal packaging. Local artisans and makers often use sustainable practices and materials. Every purchase is a vote for the kind of world you want to live in.
+                </p>
+
+                <div class="highlight-box">
+                    <h3>Impact by Numbers</h3>
+                    <p>If every household in the US replaced just one roll of virgin fiber toilet paper with recycled, we could save 470,000 trees, 1.2 million cubic feet of landfill space, and 169 million gallons of water.</p>
+                </div>
+
+                <h2 id="section-9">9. Reduce Water Consumption</h2>
+                <p>
+                    Water scarcity affects billions globally. Simple changes like fixing leaks, taking shorter showers, and installing low-flow fixtures can reduce water usage by 30%. Collect rainwater for gardens and choose drought-resistant plants for landscaping.
+                </p>
+
+                <h2 id="section-10">10. Educate and Inspire Others</h2>
+                <p>
+                    Sustainable living becomes more impactful when shared. Share your journey, successes, and challenges with friends and family. Join local environmental groups, participate in community clean-ups, and support environmental education. Change happens when communities work together toward common goals.
+                </p>
+
+                <figure class="article-image">
+                    <img src="https://images.pexels.com/photos/5231143/pexels-photo-5231143.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop" alt="Community garden">
+                    <figcaption>Community initiatives multiply the impact of individual actions</figcaption>
+                </figure>
+
+                <h3>Conclusion</h3>
+                <p>
+                    Sustainable living in 2025 is about making conscious choices that benefit both people and planet. Start with one or two changes and gradually incorporate more as they become habits. Remember, perfection isn't the goal—progress is. Every small action contributes to a larger movement toward a more sustainable future.
+                </p>
+
+                <p>
+                    The journey to sustainability is ongoing and evolving. What matters most is that we begin, persist, and inspire others along the way. Together, we can create a world where living sustainably isn't just possible—it's the norm.
+                </p>
+            </div>
+        `
+    },
+    2: {
+        title: "The Ultimate Guide to Indoor Gardening",
+        category: "Home & Garden",
+        author: "Michael Chen",
+        authorTitle: "Horticulturist & Garden Designer",
+        authorBio: "Michael is a certified horticulturist with 10+ years of experience in sustainable gardening and landscape design.",
+        authorAvatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop",
+        date: "January 26, 2025",
+        readTime: "10 min read",
+        views: 980,
+        headerImage: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1200&h=600&fit=crop",
+        content: `
+            <p class="article-lead">
+                Indoor gardening has revolutionized how we think about growing plants, bringing nature into our living spaces regardless of climate or season. Whether you're a beginner with a single windowsill or an enthusiast with dedicated grow rooms, this comprehensive guide will help you create your own thriving indoor garden paradise.
+            </p>
+
+            <div class="article-body">
+                <h2 id="section-1">Understanding Indoor Gardening Fundamentals</h2>
+                <p>
+                    Indoor gardening is more than just keeping houseplants alive—it's about creating a sustainable ecosystem within your home. The key to success lies in understanding how plants interact with their indoor environment and providing conditions that mimic their natural habitats.
+                </p>
+
+                <figure class="article-image">
+                    <img src="https://images.unsplash.com/photo-1545241047-6083a3684587?w=800&h=500&fit=crop" alt="Indoor garden setup">
+                    <figcaption>A well-organized indoor garden maximizes space and light efficiency</figcaption>
+                </figure>
+
+                <p>
+                    Light is perhaps the most critical factor in indoor gardening. Most homes don't provide enough natural light for optimal plant growth, especially during winter months. Understanding your space's light conditions—from bright direct sunlight to low indirect light—will determine which plants will thrive in your environment.
+                </p>
+
+                <h2 id="section-2">Choosing the Right Plants for Your Space</h2>
+                <p>
+                    Not all plants are created equal when it comes to indoor cultivation. Some species have evolved to thrive in low-light conditions of forest floors, making them perfect for indoor environments. Others require more intensive care but reward you with stunning blooms or edible harvests.
+                </p>
+
+                <div class="tip-box">
+                    <h4><i class="fas fa-leaf"></i> Beginner-Friendly Plants</h4>
+                    <p>Start with resilient varieties like pothos, snake plants, ZZ plants, and spider plants. These forgive occasional neglect and adapt well to various light conditions.</p>
+                </div>
+
+                <h3>Low-Light Champions</h3>
+                <p>
+                    For spaces with minimal natural light, consider Chinese evergreens, cast iron plants, or peace lilies. These plants have adapted to survive under forest canopies and can thrive with just ambient room lighting. They're perfect for offices, bathrooms, or north-facing rooms.
+                </p>
+
+                <h3>Edible Indoor Gardens</h3>
+                <p>
+                    Growing your own food indoors is incredibly rewarding. Herbs like basil, mint, and cilantro flourish on sunny windowsills. Microgreens can be grown year-round with minimal space, providing nutrient-dense additions to meals. Even tomatoes, peppers, and lettuce can be grown indoors with proper lighting.
+                </p>
+
+                <div class="image-gallery">
+                    <figure class="article-image">
+                        <img src="https://images.unsplash.com/photo-1509423350716-97f9360b4e09?w=400&h=300&fit=crop" alt="Herb garden">
+                        <figcaption>Fresh herbs thriving on a kitchen windowsill</figcaption>
+                    </figure>
+                    <figure class="article-image">
+                        <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?w=400&h=300&fit=crop" alt="Microgreens">
+                        <figcaption>Microgreens provide fresh nutrition in minimal space</figcaption>
+                    </figure>
+                </div>
+
+                <h2 id="section-3">Mastering Indoor Growing Conditions</h2>
+                
+                <h3>Lighting Solutions</h3>
+                <p>
+                    When natural light isn't sufficient, artificial grow lights become essential. LED grow lights have revolutionized indoor gardening—they're energy-efficient, produce less heat, and can be tailored to specific light spectrums plants need. Full-spectrum LEDs mimic sunlight and support all stages of plant growth.
+                </p>
+
+                <figure class="article-image">
+                    <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=800&h=500&fit=crop" alt="LED grow lights">
+                    <figcaption>Modern LED grow lights provide optimal spectrum for plant growth</figcaption>
+                </figure>
+
+                <h3>Temperature and Humidity Control</h3>
+                <p>
+                    Most houseplants prefer temperatures between 65-75°F (18-24°C) with humidity levels of 40-60%. In dry climates or during winter heating season, use humidifiers or create humidity trays by placing pebbles and water beneath plant containers. Group plants together to create beneficial microclimates.
+                </p>
+
+                <blockquote>
+                    "The secret to lush indoor gardens isn't just about watering and light—it's about creating the right microenvironment where plants can truly thrive."
+                </blockquote>
+
+                <h2 id="section-4">Soil, Water, and Nutrition</h2>
+                <p>
+                    Indoor plants require well-draining potting mix rather than garden soil, which can compact and suffocate roots in containers. Quality potting mix contains perlite or vermiculite for drainage, peat moss or coir for moisture retention, and compost for nutrients.
+                </p>
+
+                <h3>Watering Wisdom</h3>
+                <p>
+                    Overwatering kills more houseplants than any other cause. Learn to read your plants' signals: drooping leaves might indicate either too much or too little water. Stick your finger into the soil—if the top inch is dry, it's usually time to water. Use room-temperature water and ensure pots have drainage holes.
+                </p>
+
+                <div class="highlight-box">
+                    <h3>The 'Bottom-Up' Method</h3>
+                    <p>Place plants in a tray of water and let them absorb moisture from below. This encourages deep root growth and prevents overwatering.</p>
+                </div>
+
+                <h2 id="section-5">Advanced Techniques: Hydroponics and Vertical Gardens</h2>
+                <p>
+                    Hydroponic systems eliminate soil entirely, growing plants in nutrient-rich water solutions. These systems can produce faster growth and higher yields while using 90% less water than traditional gardening. Modern countertop hydroponic gardens make this technology accessible to everyone.
+                </p>
+
+                <figure class="article-image">
+                    <img src="https://images.pexels.com/photos/8157433/pexels-photo-8157433.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop" alt="Hydroponic system">
+                    <figcaption>Hydroponic systems offer soil-free growing with impressive results</figcaption>
+                </figure>
+
+                <p>
+                    Vertical gardening maximizes limited space by growing plants upward. Living walls, tiered planters, and hanging gardens transform blank walls into productive growing spaces. This technique is perfect for small apartments or anyone wanting to make a dramatic green statement.
+                </p>
+
+                <h2 id="section-6">Troubleshooting Common Indoor Garden Problems</h2>
+                <p>
+                    Even experienced gardeners face challenges. Yellowing leaves often indicate nutrient deficiency or overwatering. Brown leaf tips suggest low humidity or fluoride in tap water. Pest problems can usually be managed with neem oil or insecticidal soap. Regular observation helps catch problems early.
+                </p>
+
+                <h2 id="section-7">Creating Your Indoor Garden Ecosystem</h2>
+                <p>
+                    Think beyond individual plants to create a cohesive indoor ecosystem. Combine plants with similar care requirements. Use varying heights and textures for visual interest. Include air-purifying plants like spider plants and peace lilies to improve indoor air quality.
+                </p>
+
+                <figure class="article-image">
+                    <img src="https://images.pexels.com/photos/5699525/pexels-photo-5699525.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop" alt="Indoor garden corner">
+                    <figcaption>A thoughtfully designed indoor garden corner becomes a living artwork</figcaption>
+                </figure>
+
+                <h3>Conclusion</h3>
+                <p>
+                    Indoor gardening offers endless possibilities for bringing nature into your home. Whether you're growing fresh herbs for cooking, creating a tropical oasis, or purifying your air with houseplants, the key is to start small and learn as you grow. Each plant teaches valuable lessons about care, patience, and the rewards of nurturing life.
+                </p>
+
+                <p>
+                    Remember, every expert gardener was once a beginner. Embrace the learning process, celebrate small victories, and don't be discouraged by occasional failures. With time and attention, you'll develop the intuition and skills to create thriving indoor gardens that enhance your living space and well-being.
+                </p>
+            </div>
+        `
+    },
+    3: {
+        title: "Mindful Morning Routines for Better Days",
+        category: "Wellness",
+        author: "Sarah Williams",
+        authorTitle: "Certified Wellness Coach",
+        authorBio: "Sarah is a certified yoga instructor and mindfulness coach helping people create balanced, intentional lives.",
+        authorAvatar: "https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop",
+        date: "January 24, 2025",
+        readTime: "7 min read",
+        views: 1450,
+        headerImage: "https://images.pexels.com/photos/3820425/pexels-photo-3820425.jpeg?auto=compress&cs=tinysrgb&w=1200&h=600&fit=crop",
+        content: `
+            <p class="article-lead">
+                How you start your morning sets the tone for your entire day. A mindful morning routine isn't about waking up at 4 AM or following a rigid schedule—it's about creating intentional practices that align with your values and support your well-being. Let's explore how to craft a morning routine that transforms your days from chaotic to centered.
+            </p>
+
+            <div class="article-body">
+                <h2 id="section-1">The Science Behind Morning Routines</h2>
+                <p>
+                    Our brains are most receptive to positive habits in the morning when willpower is at its peak. Research shows that people who maintain consistent morning routines experience lower stress levels, improved focus, and greater life satisfaction. The key lies in activating your parasympathetic nervous system—your body's rest and digest mode—before the demands of the day trigger stress responses.
+                </p>
+
+                <figure class="article-image">
+                    <img src="https://images.pexels.com/photos/4498220/pexels-photo-4498220.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop" alt="Peaceful morning meditation">
+                    <figcaption>Starting the day with meditation sets a calm, focused tone</figcaption>
+                </figure>
+
+                <h2 id="section-2">Designing Your Ideal Morning</h2>
+                <p>
+                    Your perfect morning routine should reflect your unique needs and circumstances. A parent's routine will differ from a student's, and that's perfectly fine. The goal is consistency and intentionality, not perfection. Start by identifying what you need most: energy, calm, creativity, or connection?
+                </p>
+
+                <div class="tip-box">
+                    <h4><i class="fas fa-sun"></i> Morning Routine Building Blocks</h4>
+                    <p>Choose 3-5 activities that resonate with you: meditation, journaling, exercise, reading, gratitude practice, or creative expression. Start with just 15-30 minutes and expand gradually.</p>
+                </div>
+
+                <h2 id="section-3">The Power of Mindful Awakening</h2>
+                <p>
+                    Instead of reaching for your phone immediately, take five deep breaths before opening your eyes. Set an intention for the day—not a to-do list, but a quality you want to embody: patience, creativity, or presence. This simple practice activates your prefrontal cortex, the brain's executive center, preparing you for thoughtful rather than reactive responses.
+                </p>
+
+                <h3>Hydration and Movement</h3>
+                <p>
+                    After hours of sleep, your body craves hydration. Start with a glass of warm water with lemon to kickstart digestion and metabolism. Follow with gentle movement—stretching, yoga, or a short walk. Even five minutes of movement increases blood flow, releases endorphins, and signals your body that it's time to wake up.
+                </p>
+
+                <div class="image-gallery">
+                    <figure class="article-image">
+                        <img src="https://images.pexels.com/photos/3822906/pexels-photo-3822906.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Morning yoga stretch">
+                        <figcaption>Gentle yoga awakens the body mindfully</figcaption>
+                    </figure>
+                    <figure class="article-image">
+                        <img src="https://images.pexels.com/photos/1153369/pexels-photo-1153369.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Healthy morning hydration">
+                        <figcaption>Proper hydration jumpstarts your metabolism</figcaption>
+                    </figure>
+                </div>
+
+                <h2 id="section-4">Meditation and Mindfulness Practices</h2>
+                <p>
+                    Meditation doesn't require sitting in lotus position for an hour. Start with just five minutes of focused breathing or use a guided meditation app. The goal isn't to empty your mind but to observe your thoughts without judgment. This practice strengthens your ability to remain centered throughout the day's challenges.
+                </p>
+
+                <blockquote>
+                    "Meditation is not about stopping thoughts, but recognizing that we are more than our thoughts and our feelings." - Arianna Huffington
+                </blockquote>
+
+                <h2 id="section-5">Journaling for Clarity</h2>
+                <p>
+                    Morning pages—writing three pages of stream-of-consciousness thoughts—can clear mental clutter and unlock creativity. If three pages feel overwhelming, start with gratitude journaling: list three things you're grateful for and why. This simple practice rewires your brain to notice positivity throughout the day.
+                </p>
+
+                <figure class="article-image">
+                    <img src="https://images.pexels.com/photos/4116783/pexels-photo-4116783.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop" alt="Morning journaling">
+                    <figcaption>Journaling provides clarity and sets daily intentions</figcaption>
+                </figure>
+
+                <h2 id="section-6">Nourishing Your Body Mindfully</h2>
+                <p>
+                    Break your fast with intention. Choose foods that provide sustained energy rather than sugar spikes. Whole grains, proteins, and healthy fats stabilize blood sugar and support cognitive function. Eat without distractions—no emails, no news. This mindful eating practice improves digestion and satisfaction.
+                </p>
+
+                <div class="highlight-box">
+                    <h3>Quick Mindful Breakfast Ideas</h3>
+                    <p>Overnight oats with nuts and berries, avocado toast with poached egg, or green smoothie with protein powder. Prepare ingredients the night before to maintain morning calm.</p>
+                </div>
+
+                <h2 id="section-7">Digital Boundaries</h2>
+                <p>
+                    Checking emails and social media immediately upon waking triggers stress hormones and reactive thinking. Establish a 'phone-free' period during your morning routine. If you use your phone as an alarm, switch to airplane mode at night or invest in a traditional alarm clock.
+                </p>
+
+                <h2 id="section-8">Adapting Your Routine to Life's Seasons</h2>
+                <p>
+                    Your morning routine should evolve with your life circumstances. During stressful periods, prioritize calming practices. When feeling stagnant, add energizing elements. Be flexible while maintaining core practices that ground you. Remember, consistency matters more than perfection.
+                </p>
+
+                <figure class="article-image">
+                    <img src="https://images.pexels.com/photos/704569/pexels-photo-704569.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop" alt="Mindful breakfast">
+                    <figcaption>A nourishing breakfast enjoyed mindfully fuels body and mind</figcaption>
+                </figure>
+
+                <h2 id="section-9">Creating Sustainable Change</h2>
+                <p>
+                    Start small—add one practice at a time. Wake up just 15 minutes earlier initially. Stack new habits onto existing ones: meditate right after brushing your teeth. Track your routine for 21 days to establish the neural pathways that make it automatic. Celebrate small wins to maintain motivation.
+                </p>
+
+                <h3>Conclusion</h3>
+                <p>
+                    A mindful morning routine is an investment in your overall well-being. It's not about perfection or following someone else's formula—it's about creating space for practices that help you show up as your best self. Start tomorrow with just one mindful practice. Notice how it affects your day. Build from there.
+                </p>
+
+                <p>
+                    Remember, the goal isn't to have a perfect morning but to start your day with intention. Some mornings will be rushed, and that's okay. What matters is returning to your practice, knowing that each mindful morning is a gift you give yourself—one that ripples through every aspect of your life.
+                </p>
+            </div>
+        `
+    }
+};
+
+// Add more articles with similar detailed content structure...
+
+// DOM Elements
+const mobileToggle = document.getElementById('mobileToggle');
+const navMenu = document.getElementById('navMenu');
+
+// Get article ID from URL
+const urlParams = new URLSearchParams(window.location.search);
+const articleId = urlParams.get('id') || 1;
+
+// Load article content
+function loadArticle() {
+    const article = articlesData[articleId] || articlesData[1];
+    
+    // Load header
+    const headerHTML = `
+        <div class="container">
+            <div class="article-header-content">
+                <span class="article-category-badge">${article.category}</span>
+                <h1 class="article-title">${article.title}</h1>
+                <div class="article-meta-header">
+                    <span><i class="fas fa-user"></i> ${article.author}</span>
+                    <span><i class="fas fa-calendar"></i> ${article.date}</span>
+                    <span><i class="fas fa-clock"></i> ${article.readTime}</span>
+                    <span><i class="fas fa-eye"></i> ${article.views} views</span>
+                </div>
+            </div>
+        </div>
+    `;
+    document.getElementById('articleHeader').innerHTML = headerHTML;
+    
+    // Set background image
+    document.getElementById('articleHeader').style.background = `linear-gradient(rgba(82, 183, 136, 0.8), rgba(149, 213, 178, 0.8)), url(${article.headerImage}) center/cover`;
+    
+    // Load main content
+    document.getElementById('articleMain').innerHTML = article.content;
+    
+    // Load author info
+    const authorHTML = `
+        <img src="${article.authorAvatar}" alt="${article.author}" class="author-avatar">
+        <h3 class="author-name">${article.author}</h3>
+        <p class="author-title">${article.authorTitle}</p>
+        <p class="author-bio">${article.authorBio}</p>
+        <div class="author-social">
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+    `;
+    document.getElementById('authorCard').innerHTML = authorHTML;
+    
+    // Generate table of contents
+    generateTOC();
+    
+    // Load related articles
+    loadRelatedArticles();
+    
+    // Load comments
+    loadComments();
+}
+
+// Generate Table of Contents
+function generateTOC() {
+    const headers = document.querySelectorAll('.article-body h2, .article-body h3');
+    let tocHTML = '<ul>';
+    
+    headers.forEach(header => {
+        const id = header.id || header.textContent.toLowerCase().replace(/\s+/g, '-');
+        header.id = id;
+        
+        if (header.tagName === 'H2') {
+            tocHTML += `<li><a href="#${id}">${header.textContent}</a></li>`;
+        } else {
+            tocHTML += `<ul><li><a href="#${id}">${header.textContent}</a></li></ul>`;
+        }
+    });
+    
+    tocHTML += '</ul>';
+    document.getElementById('tableOfContents').innerHTML = tocHTML;
+    
+    // Add smooth scrolling and active state
+    document.querySelectorAll('.toc-nav a').forEach(link => {
+        link.addEventListener('click', (e) => {
+            e.preventDefault();
+            const target = document.querySelector(link.getAttribute('href'));
+            target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+    });
+}
+
+// Load Related Articles
+function loadRelatedArticles() {
+    const relatedHTML = Object.keys(articlesData)
+        .filter(id => id !== articleId)
+        .slice(0, 3)
+        .map(id => {
+            const article = articlesData[id];
+            return `
+                <div class="related-article-item" onclick="window.location.href='article.html?id=${id}'">
+                    <img src="${article.headerImage}" alt="${article.title}" class="related-article-thumb">
+                    <div class="related-article-info">
+                        <h4 class="related-article-title">${article.title}</h4>
+                        <span class="related-article-date">${article.date}</span>
+                    </div>
+                </div>
+            `;
+        }).join('');
+    
+    document.getElementById('relatedArticles').innerHTML = relatedHTML;
+}
+
+// Load Comments
+function loadComments() {
+    const comments = [
+        {
+            name: "John Doe",
+            date: "2 hours ago",
+            text: "Great article! These tips are really practical and easy to implement."
+        },
+        {
+            name: "Jane Smith",
+            date: "5 hours ago",
+            text: "I've been following these practices for months now and the difference is incredible. Thanks for sharing!"
+        },
+        {
+            name: "Mike Johnson",
+            date: "1 day ago",
+            text: "Very informative. I especially appreciate the scientific backing for these recommendations."
+        }
+    ];
+    
+    const commentsHTML = comments.map(comment => `
+        <div class="comment-item">
+            <div class="comment-avatar">
+                <i class="fas fa-user"></i>
+            </div>
+            <div class="comment-content">
+                <div class="comment-header">
+                    <span class="comment-author">${comment.name}</span>
+                    <span class="comment-date">${comment.date}</span>
+                </div>
+                <p class="comment-text">${comment.text}</p>
+            </div>
+        </div>
+    `).join('');
+    
+    document.getElementById('commentsList').innerHTML = commentsHTML;
+}
+
+// Share functionality
+function shareArticle(platform) {
+    const url = window.location.href;
+    const title = document.querySelector('.article-title').textContent;
+    
+    const shareUrls = {
+        facebook: `https://www.facebook.com/sharer/sharer.php?u=${url}`,
+        twitter: `https://twitter.com/intent/tweet?url=${url}&text=${title}`,
+        pinterest: `https://pinterest.com/pin/create/button/?url=${url}&description=${title}`,
+        linkedin: `https://www.linkedin.com/sharing/share-offsite/?url=${url}`,
+        email: `mailto:?subject=${title}&body=Check out this article: ${url}`
+    };
+    
+    if (shareUrls[platform]) {
+        window.open(shareUrls[platform], '_blank');
+    }
+}
+
+// Initialize
+document.addEventListener('DOMContentLoaded', () => {
+    loadArticle();
+    
+    // Mobile menu toggle
+    mobileToggle.addEventListener('click', () => {
+        navMenu.classList.toggle('active');
+    });
+    
+    // Comment form
+    document.getElementById('commentForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        alert('Thank you for your comment! It will be published after review.');
+        e.target.reset();
+    });
+    
+    // Newsletter form
+    document.querySelector('.newsletter-inline').addEventListener('submit', (e) => {
+        e.preventDefault();
+        alert('Thank you for subscribing!');
+        e.target.reset();
+    });
+    
+    // Highlight TOC on scroll
+    window.addEventListener('scroll', () => {
+        const headers = document.querySelectorAll('.article-body h2, .article-body h3');
+        const tocLinks = document.querySelectorAll('.toc-nav a');
+        
+        headers.forEach((header, index) => {
+            const rect = header.getBoundingClientRect();
+            if (rect.top >= 0 && rect.top <= 150) {
+                tocLinks.forEach(link => link.classList.remove('active'));
+                if (tocLinks[index]) {
+                    tocLinks[index].classList.add('active');
+                }
+            }
+        });
+    });
+});

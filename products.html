@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Megavariety</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="products-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <svg class="logo-svg" viewBox="0 0 200 60">
+                            <text x="10" y="40" class="logo-text">Megavariety</text>
+                            <circle cx="180" cy="30" r="8" class="logo-accent"></circle>
+                        </svg>
+                    </div>
+                    <button class="mobile-toggle" id="mobileToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="products.html" class="active">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Product Reviews</h1>
+            <p>Carefully curated sustainable products for conscious living</p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-page-section">
+        <div class="container">
+            <!-- Filter Bar -->
+            <div class="products-filter-bar">
+                <div class="filter-group">
+                    <select id="productCategoryFilter" class="filter-select">
+                        <option value="">All Categories</option>
+                        <option value="eco-products">Eco Products</option>
+                        <option value="wellness">Wellness</option>
+                        <option value="tech">Tech</option>
+                        <option value="home">Home</option>
+                        <option value="gardening">Gardening</option>
+                        <option value="outdoor">Outdoor</option>
+                    </select>
+                    <select id="priceFilter" class="filter-select">
+                        <option value="">All Prices</option>
+                        <option value="0-25">Under $25</option>
+                        <option value="25-50">$25 - $50</option>
+                        <option value="50-100">$50 - $100</option>
+                        <option value="100+">Over $100</option>
+                    </select>
+                    <select id="ratingFilter" class="filter-select">
+                        <option value="">All Ratings</option>
+                        <option value="4.5">4.5+ Stars</option>
+                        <option value="4">4+ Stars</option>
+                        <option value="3.5">3.5+ Stars</option>
+                    </select>
+                </div>
+                <div class="products-search">
+                    <input type="text" id="productSearch" placeholder="Search products...">
+                    <button id="productSearchBtn"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div id="productsPageGrid" class="products-page-grid">
+                <!-- Products will be loaded here -->
+            </div>
+
+            <!-- Load More Button -->
+            <div class="load-more-container">
+                <button id="loadMoreBtn" class="btn btn-secondary">Load More Products</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Modal -->
+    <div id="productModal" class="product-modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div id="modalProductContent">
+                <!-- Product details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Megavariety</h3>
+                    <p>Your source for fresh perspectives on natural living, sustainable products, and mindful lifestyle choices.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="blog.html">Latest Articles</a></li>
+                        <li><a href="products.html">Product Reviews</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-pinterest"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Megavariety. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="products-script.js"></script>
+</body>
+</html>

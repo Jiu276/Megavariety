@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article - Megavariety</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="article-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <svg class="logo-svg" viewBox="0 0 200 60">
+                            <text x="10" y="40" class="logo-text">Megavariety</text>
+                            <circle cx="180" cy="30" r="8" class="logo-accent"></circle>
+                        </svg>
+                    </div>
+                    <button class="mobile-toggle" id="mobileToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="blog.html" class="active">Blog</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Article Header -->
+    <section class="article-header" id="articleHeader">
+        <!-- Dynamic content will be loaded here -->
+    </section>
+
+    <!-- Article Content -->
+    <article class="article-content">
+        <div class="container">
+            <div class="article-layout">
+                <!-- Main Article -->
+                <div class="article-main" id="articleMain">
+                    <!-- Article content will be loaded here -->
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="article-sidebar">
+                    <!-- Author Info -->
+                    <div class="sidebar-card author-card" id="authorCard">
+                        <!-- Author info will be loaded here -->
+                    </div>
+
+                    <!-- Table of Contents -->
+                    <div class="sidebar-card toc-card">
+                        <h3>Table of Contents</h3>
+                        <nav id="tableOfContents" class="toc-nav">
+                            <!-- TOC will be generated here -->
+                        </nav>
+                    </div>
+
+                    <!-- Share Buttons -->
+                    <div class="sidebar-card share-card">
+                        <h3>Share This Article</h3>
+                        <div class="share-buttons">
+                            <button class="share-btn facebook" onclick="shareArticle('facebook')">
+                                <i class="fab fa-facebook-f"></i>
+                            </button>
+                            <button class="share-btn twitter" onclick="shareArticle('twitter')">
+                                <i class="fab fa-twitter"></i>
+                            </button>
+                            <button class="share-btn pinterest" onclick="shareArticle('pinterest')">
+                                <i class="fab fa-pinterest-p"></i>
+                            </button>
+                            <button class="share-btn linkedin" onclick="shareArticle('linkedin')">
+                                <i class="fab fa-linkedin-in"></i>
+                            </button>
+                            <button class="share-btn email" onclick="shareArticle('email')">
+                                <i class="fas fa-envelope"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Related Articles -->
+                    <div class="sidebar-card related-card">
+                        <h3>Related Articles</h3>
+                        <div id="relatedArticles" class="related-articles">
+                            <!-- Related articles will be loaded here -->
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </article>
+
+    <!-- Comments Section -->
+    <section class="comments-section">
+        <div class="container">
+            <div class="comments-wrapper">
+                <h2>Comments</h2>
+                <div class="comment-form-wrapper">
+                    <h3>Leave a Comment</h3>
+                    <form id="commentForm" class="comment-form">
+                        <div class="form-row">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <textarea placeholder="Your comment..." rows="5" required></textarea>
+                        <button type="submit" class="btn btn-primary">Post Comment</button>
+                    </form>
+                </div>
+                
+                <div id="commentsList" class="comments-list">
+                    <!-- Comments will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter CTA -->
+    <section class="article-newsletter">
+        <div class="container">
+            <div class="newsletter-box">
+                <h2>Enjoyed This Article?</h2>
+                <p>Subscribe to our newsletter for more sustainable living tips and eco-friendly product recommendations</p>
+                <form class="newsletter-inline">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Megavariety</h3>
+                    <p>Your source for fresh perspectives on natural living, sustainable products, and mindful lifestyle choices.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="blog.html">Latest Articles</a></li>
+                        <li><a href="products.html">Product Reviews</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-pinterest"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Megavariety. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="article-script.js"></script>
+</body>
+</html>
