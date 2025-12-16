@@ -1,6 +1,17 @@
 // Article and Product Data
 const articles = [
     {
+        id: 10,
+        title: "Bradford Exchange: Your Destination for Disney & PEANUTS",
+        excerpt: "Explore licensed Disney and PEANUTS collectibles, décor, and gifts curated by Bradford Exchange.",
+        category: "Tech Reviews",
+        categorySlug: "tech-reviews",
+        image: "image/Bradfordex1.png",
+        author: "Olivia Turner",
+        date: "December 12, 2025",
+        content: "Bradford Exchange brings together Disney and PEANUTS collectibles with limited-edition art, décor, jewelry, and thoughtful gifts—perfect for fans who want display-ready pieces that feel authentic and memorable."
+    },
+    {
         id: 1,
         title: "10 Sustainable Living Tips for 2025",
         excerpt: "Discover practical ways to reduce your environmental footprint and live more sustainably in your daily life.",
@@ -101,6 +112,9 @@ const articles = [
     }
 ];
 
+// Pre-sort articles by date (newest first) for consistent ordering on the homepage
+const sortedArticles = [...articles].sort((a, b) => new Date(b.date) - new Date(a.date));
+
 const products = [
     {
         id: 1,
@@ -177,7 +191,7 @@ const newsletterForm = document.getElementById('newsletterForm');
 // State
 let currentPage = 1;
 const articlesPerPage = 6;
-let filteredArticles = [...articles];
+let filteredArticles = [...sortedArticles];
 let currentCategory = null;
 
 // Initialize
@@ -293,10 +307,10 @@ function setupCategoryFilters() {
 function filterByCategory(category) {
     if (currentCategory === category) {
         currentCategory = null;
-        filteredArticles = [...articles];
+        filteredArticles = [...sortedArticles];
     } else {
         currentCategory = category;
-        filteredArticles = articles.filter(article => 
+        filteredArticles = sortedArticles.filter(article => 
             article.categorySlug === category
         );
     }
@@ -313,9 +327,9 @@ function performSearch() {
     const searchTerm = searchInput.value.toLowerCase().trim();
     
     if (searchTerm === '') {
-        filteredArticles = [...articles];
+        filteredArticles = [...sortedArticles];
     } else {
-        filteredArticles = articles.filter(article => 
+        filteredArticles = sortedArticles.filter(article => 
             article.title.toLowerCase().includes(searchTerm) ||
             article.excerpt.toLowerCase().includes(searchTerm) ||
             article.category.toLowerCase().includes(searchTerm)

@@ -1,6 +1,18 @@
 // Extended articles data for blog page
 const blogArticles = [
     {
+        id: 10,
+        title: "Bradford Exchange: Your Destination for Disney & PEANUTS",
+        excerpt: "Explore officially licensed Disney and PEANUTS collectibles, décor, and gifts that turn everyday spaces into story-filled displays.",
+        category: "Tech Reviews",
+        categorySlug: "tech-reviews",
+        image: "image/Bradfordex1.png",
+        author: "Olivia Turner",
+        date: "December 12, 2025",
+        views: 0,
+        content: "Discover how Bradford Exchange curates Disney and PEANUTS collectibles that feel personal, nostalgic, and display-ready..."
+    },
+    {
         id: 1,
         title: "10 Sustainable Living Tips for 2025",
         excerpt: "Discover practical ways to reduce your environmental footprint and live more sustainably in your daily life.",
