@@ -12,6 +12,17 @@ const articles = [
         content: "Bradford Exchange brings together Disney and PEANUTS collectibles with limited-edition art, décor, jewelry, and thoughtful gifts—perfect for fans who want display-ready pieces that feel authentic and memorable."
     },
     {
+        id: 11,
+        title: "Jessops: Celebrating 90 Years of Photography & Technology",
+        excerpt: "How Jessops blends human guidance, curated gear, printing, and learning for creators.",
+        category: "Tech Reviews",
+        categorySlug: "tech-reviews",
+        image: "https://images.pexels.com/photos/811587/pexels-photo-811587.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop",
+        author: "Daniel Brooks",
+        date: "December 14, 2025",
+        content: "Jessops has spent 90 years helping people choose the right gear, print what matters, and keep learning—whether in-store or online."
+    },
+    {
         id: 1,
         title: "10 Sustainable Living Tips for 2025",
         excerpt: "Discover practical ways to reduce your environmental footprint and live more sustainably in your daily life.",

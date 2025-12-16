@@ -13,6 +13,18 @@ const blogArticles = [
         content: "Discover how Bradford Exchange curates Disney and PEANUTS collectibles that feel personal, nostalgic, and display-ready..."
     },
     {
+        id: 11,
+        title: "Jessops: Celebrating 90 Years of Photography & Technology",
+        excerpt: "How Jessops keeps gear, printing, and learning human after 90 years of serving photographers.",
+        category: "Tech Reviews",
+        categorySlug: "tech-reviews",
+        image: "https://images.pexels.com/photos/811587/pexels-photo-811587.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop",
+        author: "Daniel Brooks",
+        date: "December 14, 2025",
+        views: 0,
+        content: "Jessops blends human guidance, curated gear, printing, and lessons so photographers can keep shooting with confidence."
+    },
+    {
         id: 1,
         title: "10 Sustainable Living Tips for 2025",
         excerpt: "Discover practical ways to reduce your environmental footprint and live more sustainably in your daily life.",

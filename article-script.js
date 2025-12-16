@@ -488,6 +488,83 @@ const articlesData = {
                 </p>
             </div>
         `
+    },
+    11: {
+        title: "Jessops: Celebrating 90 Years of Photography & Technology",
+        category: "Tech Reviews",
+        author: "Daniel Brooks",
+        authorTitle: "Photographer & Gear Reviewer",
+        authorBio: "Daniel has spent 12 years testing cameras, lenses, and accessories, helping creators choose the right gear for both passion projects and paid work.",
+        authorAvatar: "https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop",
+        date: "December 14, 2025",
+        readTime: "8 min read",
+        views: 0,
+        headerImage: "https://images.pexels.com/photos/811587/pexels-photo-811587.jpeg?auto=compress&cs=tinysrgb&w=1200&h=600&fit=crop",
+        content: `
+            <p class="article-lead">
+                Ninety years on, <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dcf6aBt161DLgodJN2xJ4_avbIcmOhMuA5iKC0jlVWxQ760rjpifBhDRybTFC03raVBHg&new=https%3A%2F%2Fwww.jessops.com%2F" target="_blank" rel="nofollow noopener">Jessops</a> still feels like the shop where someone leans over the counter and asks what you actually shoot. Their online shelves bring that same warmth: mirrorless flagships beside beginner kits, plus printing, lessons, and gifts that remind you photography is a craft, not just a cart. It’s the rare store page where you feel a person behind the recommendations, not an algorithm guessing your wallet size.
+            </p>
+
+            <div class="article-body">
+                <h2 id="section-1">From High Street Counters to Hybrid Shooters</h2>
+                <p>
+                    The human side of <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dcf6aBt161DLgodJN2xJ4_avbIcmOhMuA5iKC0jlVWxQ760rjpifBhDRybTFC03raVBHg&new=https%3A%2F%2Fwww.jessops.com%2F" target="_blank" rel="nofollow noopener">Jessops</a> never left—only the doorway changed. Filters by experience level, bundles that include cards and bags, and plain-English guidance on why a fast prime might beat a superzoom make the digital shop feel like a quiet chat, not a pop-up storm. Even the way product pages on <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dcf6aBt161DLgodJN2xJ4_avbIcmOhMuA5iKC0jlVWxQ760rjpifBhDRybTFC03raVBHg&new=https%3A%2F%2Fwww.jessops.com%2F" target="_blank" rel="nofollow noopener">Jessops</a> explain use-cases reads like advice from a club mate, not copy pasted spec sheets. When you hop between camera bodies or lenses on <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dcf6aBt161DLgodJN2xJ4_avbIcmOhMuA5iKC0jlVWxQ760rjpifBhDRybTFC03raVBHg&new=https%3A%2F%2Fwww.jessops.com%2F" target="_blank" rel="nofollow noopener">Jessops</a>, the comparison feel is conversational instead of salesy.
+                </p>
+                <p>
+                    My first 50mm came from a Jessops staffer who told me, “Walk and listen to the light.” That same spirit now lives in their product notes and starter guides.
+                </p>
+
+                <figure class="article-image">
+                    <img src="https://images.pexels.com/photos/442587/pexels-photo-442587.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop" alt="Photographer checking settings on a DSLR">
+                    <figcaption>A fast prime and an unhurried walk still teach you more than specs alone.</figcaption>
+                </figure>
+
+                <h2 id="section-2">Gear That Meets You Where You Are</h2>
+                <p>
+                    Whether you’re stepping into full-frame or buying your first APS-C kit, <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dcf6aBt161DLgodJN2xJ4_avbIcmOhMuA5iKC0jlVWxQ760rjpifBhDRybTFC03raVBHg&new=https%3A%2F%2Fwww.jessops.com%2F" target="_blank" rel="nofollow noopener">Jessops</a> bundles keep the essentials close—extra batteries, fast SD cards, and a tripod that won’t wobble. The goal is fewer “day-one” regrets and more time shooting. I appreciate how many kits on <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dcf6aBt161DLgodJN2xJ4_avbIcmOhMuA5iKC0jlVWxQ760rjpifBhDRybTFC03raVBHg&new=https%3A%2F%2Fwww.jessops.com%2F" target="_blank" rel="nofollow noopener">Jessops</a> quietly add spare batteries and cloths—the boring bits that save a ruined sunset. Even their tripod and bag filters on <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dcf6aBt161DLgodJN2xJ4_avbIcmOhMuA5iKC0jlVWxQ760rjpifBhDRybTFC03raVBHg&new=https%3A%2F%2Fwww.jessops.com%2F" target="_blank" rel="nofollow noopener">Jessops</a> feel built by people who actually carry gear.
+                </p>
+                <p>
+                    Small upgrade, big change: pair your kit zoom with a single fast prime (35mm or 50mm). Use the prime for people and low light; lean on the zoom for travel flexibility.
+                </p>
+
+                <div class="image-gallery">
+                    <figure class="article-image">
+                        <img src="https://images.pexels.com/photos/167832/pexels-photo-167832.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Camera gear on a desk">
+                        <figcaption>Keep it lean: body, prime, zoom, two cards, two batteries, microfiber cloth.</figcaption>
+                    </figure>
+                </div>
+
+                <h2 id="section-3">Printing, Gifting, and Lessons that Feel Personal</h2>
+                <p>
+                    Shooting is half the story—printing makes it real. Through <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dcf6aBt161DLgodJN2xJ4_avbIcmOhMuA5iKC0jlVWxQ760rjpifBhDRybTFC03raVBHg&new=https%3A%2F%2Fwww.jessops.com%2F" target="_blank" rel="nofollow noopener">Jessops</a> you can order wall art, albums, and gifts that feel curated, not generic. Clean templates keep your images breathing instead of fighting clipart, and the ordering flow on <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dcf6aBt161DLgodJN2xJ4_avbIcmOhMuA5iKC0jlVWxQ760rjpifBhDRybTFC03raVBHg&new=https%3A%2F%2Fwww.jessops.com%2F" target="_blank" rel="nofollow noopener">Jessops</a> is short enough that you’ll actually finish a book before the files gather dust. If you want canvas or framed prints, the size and paper notes on <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dcf6aBt161DLgodJN2xJ4_avbIcmOhMuA5iKC0jlVWxQ760rjpifBhDRybTFC03raVBHg&new=https%3A%2F%2Fwww.jessops.com%2F" target="_blank" rel="nofollow noopener">Jessops</a> read like a patient clerk explaining options at the counter.
+                </p>
+                <p>
+                    New to manual mode? Jessops Academy sessions (in-store or online) walk you through shutter/ISO/aperture without drowning you in jargon—the closest thing to a friend showing you the ropes in a café.
+                </p>
+
+                <figure class="article-image">
+                    <img src="https://images.pexels.com/photos/3584830/pexels-photo-3584830.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop" alt="Printed photos laid out beside a camera">
+                    <figcaption>Print what you love. A small stack on your desk beats a thousand shots on a forgotten drive.</figcaption>
+                </figure>
+
+                <h2 id="section-4">Why Jessops Still Matters at 90</h2>
+                <p>
+                    Specs and hype are everywhere. What makes <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dcf6aBt161DLgodJN2xJ4_avbIcmOhMuA5iKC0jlVWxQ760rjpifBhDRybTFC03raVBHg&new=https%3A%2F%2Fwww.jessops.com%2F" target="_blank" rel="nofollow noopener">Jessops</a> stick is the blend of solid curation, human guidance, and services that keep you shooting—printing, gifting, training, and repairs. It’s a reminder that photography is a craft built on community, not just checkout carts, and that the best gear shop still asks how you’ll use the kit before suggesting the flashy option.
+                </p>
+                <p>
+                    Marking a milestone—a first paid shoot, a family trip, or finally printing favorites? Pick one piece of gear or one print project and start. Momentum matters more than a perfect kit.
+                </p>
+                <figure class="article-image">
+                    <img src="https://images.pexels.com/photos/167832/pexels-photo-167832.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop" alt="Minimal camera kit on a clean desk">
+                    <figcaption>Lean kits travel further. One body, one prime, one zoom, and room for your story.</figcaption>
+                </figure>
+
+                <h3 id="section-5">Bottom Line</h3>
+                <p>
+                    For creators who want more than a spec sheet, <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dcf6aBt161DLgodJN2xJ4_avbIcmOhMuA5iKC0jlVWxQ760rjpifBhDRybTFC03raVBHg&new=https%3A%2F%2Fwww.jessops.com%2F" target="_blank" rel="nofollow noopener">Jessops</a> remains a 90-year conversation about seeing, making, and sharing images. Start with gear that fits your hands, print the frames that make you feel something, and keep learning on <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dcf6aBt161DLgodJN2xJ4_avbIcmOhMuA5iKC0jlVWxQ760rjpifBhDRybTFC03raVBHg&new=https%3A%2F%2Fwww.jessops.com%2F" target="_blank" rel="nofollow noopener">Jessops</a>. The rest follows.
+                </p>
+            </div>
+        `
     }
 };
 
