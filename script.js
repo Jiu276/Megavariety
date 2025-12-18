@@ -1,6 +1,17 @@
 // Article and Product Data
 const articles = [
     {
+        id: 12,
+        title: "Lenovo: Discover the Latest Innovation in the AI Era",
+        excerpt: "How Lenovo’s AI-ready laptops turn quiet background intelligence into smoother everyday work.",
+        category: "Tech Reviews",
+        categorySlug: "tech-reviews",
+        image: "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop",
+        author: "Alex Turner",
+        date: "December 18, 2025",
+        content: "Lenovo’s latest generation of AI-focused devices blend strong hardware, comfortable design and subtle on-device intelligence so your laptop simply feels calmer, faster and more helpful throughout the day."
+    },
+    {
         id: 10,
         title: "Bradford Exchange: Your Destination for Disney & PEANUTS",
         excerpt: "Explore licensed Disney and PEANUTS collectibles, décor, and gifts curated by Bradford Exchange.",

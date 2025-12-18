@@ -1,6 +1,18 @@
 // Extended articles data for blog page
 const blogArticles = [
     {
+        id: 12,
+        title: "Lenovo: Discover the Latest Innovation in the AI Era",
+        excerpt: "A closer look at how Lenovo is building AI-ready laptops that quietly make everyday work smoother.",
+        category: "Tech Reviews",
+        categorySlug: "tech-reviews",
+        image: "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop",
+        author: "Alex Turner",
+        date: "December 18, 2025",
+        views: 0,
+        content: "From AI-ready hardware to thoughtful keyboards and ports, Lenovo devices focus on real-life workflows, not just lab scores."
+    },
+    {
         id: 10,
         title: "Bradford Exchange: Your Destination for Disney & PEANUTS",
         excerpt: "Explore officially licensed Disney and PEANUTS collectibles, décor, and gifts that turn everyday spaces into story-filled displays.",
