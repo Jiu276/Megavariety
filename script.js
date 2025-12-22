@@ -1,6 +1,17 @@
 // Article and Product Data
 const articles = [
     {
+        id: 13,
+        title: "Makera 2025 Holiday Sale: The Last Great Sale of the Year",
+        excerpt: "How Makera’s 2025 Holiday bundles help you turn a corner of your home into a real maker space.",
+        category: "Tech Reviews",
+        categorySlug: "tech-reviews",
+        image: "image/Makera1.png",
+        author: "Lily Chen",
+        date: "December 20, 2025",
+        content: "Makera’s 2025 Holiday Sale focuses on thoughtful bundles—machines plus the bits, filters and starter stock you actually need—so you can go from unboxing to first project without a second round of shopping."
+    },
+    {
         id: 12,
         title: "Lenovo: Discover the Latest Innovation in the AI Era",
         excerpt: "How Lenovo’s AI-ready laptops turn quiet background intelligence into smoother everyday work.",

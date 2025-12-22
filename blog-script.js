@@ -1,6 +1,18 @@
 // Extended articles data for blog page
 const blogArticles = [
     {
+        id: 13,
+        title: "Makera 2025 Holiday Sale: The Last Great Sale of the Year",
+        excerpt: "Why Makera’s 2025 Holiday bundles are a smart way to finally upgrade—or start—your home workshop.",
+        category: "Tech Reviews",
+        categorySlug: "tech-reviews",
+        image: "image/Makera1.png",
+        author: "Lily Chen",
+        date: "December 20, 2025",
+        views: 0,
+        content: "From starter kits to serious maker setups, Makera’s 2025 Holiday Sale focuses on complete, ready-to-build bundles instead of random discounts."
+    },
+    {
         id: 12,
         title: "Lenovo: Discover the Latest Innovation in the AI Era",
         excerpt: "A closer look at how Lenovo is building AI-ready laptops that quietly make everyday work smoother.",
