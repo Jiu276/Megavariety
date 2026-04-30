@@ -801,6 +801,191 @@ const articlesData = {
                 </p>
             </div>
         `
+    },
+    14: {
+        title: "Get Felt Breed 1.5 Advanced at Merlin Cycles – Save 53% on Gravel Bikes",
+        category: "Tech Reviews",
+        author: "Ethan Walker",
+        authorTitle: "Cycling Gear Editor",
+        authorBio: "Ethan reviews road, gravel, and commuting setups with a focus on real ride feel, long-term value, and practical upgrades.",
+        authorAvatar: "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop",
+        date: "March 23, 2026",
+        readTime: "8 min read",
+        views: 0,
+        headerImage: "https://images.pexels.com/photos/100582/pexels-photo-100582.jpeg?auto=compress&cs=tinysrgb&w=1200&h=600&fit=crop",
+        content: `
+            <p class="article-lead">
+                If you have been waiting for a serious gravel bike discount, this is one of the better deals currently live on
+                <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Merlin Cycles</a>.
+                The Felt Breed 1.5 Advanced is listed with a headline 53% saving, and for riders who want premium
+                <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Bikes</a>
+                without a premium checkout total, it is a strong option to consider.
+            </p>
+
+            <div class="article-body">
+                <h2 id="section-1">Why This Felt Breed 1.5 Advanced Deal Stands Out</h2>
+                <p>
+                    Big percentages can be noisy, but this specific offer on
+                    <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Merlin Cycles</a>
+                    is interesting because it combines a proven gravel platform with a major price drop. The Felt Breed line has built a reputation for balanced geometry, enough compliance for rough lanes, and responsive handling when pace picks up on smoother sections.
+                </p>
+                <p>
+                    For many riders shopping high-value
+                    <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">gravel bikes</a>,
+                    this is exactly the sweet spot: performance-first frame design and a reduced entry point that leaves budget for pedals, lights, or a second wheelset.
+                </p>
+
+                <figure class="article-image">
+                    <img src="https://images.pexels.com/photos/100582/pexels-photo-100582.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop" alt="Gravel bike parked on a countryside trail">
+                    <figcaption>A capable gravel bike setup lets you move from tarmac to dirt with confidence.</figcaption>
+                </figure>
+
+                <h2 id="section-2">Who Should Consider This Merlin Cycles Offer</h2>
+                <p>
+                    This deal is a good fit for riders moving up from entry-level
+                    <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Bikes</a>,
+                    road cyclists adding an all-road machine, and commuters who want one bike that can handle weekday miles plus weekend trails. If you value versatility, the Felt Breed 1.5 Advanced checks a lot of boxes.
+                </p>
+                <p>
+                    Browsing the sale listings on
+                    <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Merlin Cycles</a>
+                    also makes comparison easy, so you can line this model up against other discounted
+                    <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">gravel bikes</a>
+                    before making a final decision.
+                </p>
+
+                <div class="image-gallery">
+                    <figure class="article-image">
+                        <img src="https://images.pexels.com/photos/1619299/pexels-photo-1619299.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Cyclist riding a gravel bike on mixed terrain">
+                        <figcaption>Mixed-terrain riding rewards stable geometry and predictable handling.</figcaption>
+                    </figure>
+                    <figure class="article-image">
+                        <img src="https://images.pexels.com/photos/2402235/pexels-photo-2402235.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Close-up of a gravel bike drivetrain and rear wheel">
+                        <figcaption>When value is strong, riders can keep budget for fit and finishing upgrades.</figcaption>
+                    </figure>
+                </div>
+
+                <h2 id="section-3">Buying Tips Before You Checkout</h2>
+                <p>
+                    First, verify frame size and standover against your fit notes. Second, check tyre clearance and gearing for your typical routes. Third, compare complete build details with nearby options on
+                    <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Merlin Cycles</a>
+                    so you know exactly why this deal works for you.
+                </p>
+                <p>
+                    Shoppers focusing on long-term value rather than just sticker price usually end up happier with their
+                    <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Bikes</a>,
+                    and this 53% discount makes that value equation much easier to justify.
+                </p>
+
+                <div class="highlight-box">
+                    <h3>Quick Take</h3>
+                    <p>The Felt Breed 1.5 Advanced on <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Merlin Cycles</a> is one of the cleaner premium <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">gravel bikes</a> offers if you want performance and a serious markdown in one package.</p>
+                </div>
+
+                <h3 id="section-4">Final Thoughts</h3>
+                <p>
+                    The best bike deals are the ones that still make sense after the headline discount is gone. In this case, the Felt Breed 1.5 Advanced combines trusted gravel DNA with a meaningful saving on
+                    <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Merlin Cycles</a>.
+                </p>
+                <p>
+                    If you have been comparing
+                    <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Bikes</a>
+                    for spring riding, this is a practical time to lock in value and start the season with a setup that can handle almost any route.
+                </p>
+            </div>
+        `
+    },
+    15: {
+        title: "Merlin Cycles’ Tubeless Tyre Bundles – Save Up to 64% on Continental & Stans",
+        category: "Tech Reviews",
+        author: "Ethan Walker",
+        authorTitle: "Cycling Gear Editor",
+        authorBio: "Ethan reviews road, gravel, and commuting setups with a focus on real ride feel, long-term value, and practical upgrades.",
+        authorAvatar: "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop",
+        date: "April 17, 2026",
+        readTime: "7 min read",
+        views: 0,
+        headerImage: "https://images.pexels.com/photos/1478442/pexels-photo-1478442.jpeg?auto=compress&cs=tinysrgb&w=1200&h=600&fit=crop",
+        content: `
+            <p class="article-lead">
+                Going tubeless can completely change ride comfort and puncture confidence, but bundle pricing is what often makes the upgrade worthwhile.
+                Current deals on
+                <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Merlin Cycles</a>
+                include tubeless tyre bundles with savings up to 64% across selected Continental and Stans combinations, making it a smart moment to refresh performance on your
+                <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Bikes</a>.
+            </p>
+
+            <div class="article-body">
+                <h2 id="section-1">Why Tubeless Bundles Are Worth Watching</h2>
+                <p>
+                    A complete tubeless setup usually means buying tyres, sealant, valves, tape, and sometimes extras you forgot on the first order. The benefit of curated offers on
+                    <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Merlin Cycles</a>
+                    is simple: compatible parts, lower total spend, and less setup friction.
+                </p>
+                <p>
+                    Riders building reliable all-weather
+                    <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Bikes</a>
+                    often find these bundles save both money and workshop time compared with buying each component separately.
+                </p>
+
+                <figure class="article-image">
+                    <img src="https://images.pexels.com/photos/1478442/pexels-photo-1478442.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop" alt="Close-up of bicycle tyre and wheel setup">
+                    <figcaption>Tubeless-ready wheels and tyres can improve comfort and reduce puncture interruptions.</figcaption>
+                </figure>
+
+                <h2 id="section-2">Continental and Stans: A Practical Combo</h2>
+                <p>
+                    The Continental tyre options featured on
+                    <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Merlin Cycles</a>
+                    are popular because they balance rolling speed with dependable grip, while Stans products remain a go-to for dependable sealant and easy maintenance.
+                </p>
+                <p>
+                    For riders running mixed-terrain
+                    <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Bikes</a>,
+                    this pairing is often a sensible middle ground: predictable cornering feel, solid puncture behavior, and straightforward refresh cycles.
+                </p>
+
+                <div class="image-gallery">
+                    <figure class="article-image">
+                        <img src="https://images.pexels.com/photos/5807612/pexels-photo-5807612.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Mechanic installing tubeless tyre">
+                        <figcaption>A careful first install pays off with fewer pressure and sealant issues later.</figcaption>
+                    </figure>
+                    <figure class="article-image">
+                        <img src="https://images.pexels.com/photos/248547/pexels-photo-248547.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Cyclist riding fast on open road">
+                        <figcaption>Dialed tyre pressure helps bikes feel faster, calmer, and more controlled.</figcaption>
+                    </figure>
+                </div>
+
+                <h2 id="section-3">How to Choose the Right Bundle</h2>
+                <p>
+                    Start with your riding surface: smoother roads, rough gravel, or mixed commuting. Then check tyre width compatibility and rim recommendations directly on
+                    <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Merlin Cycles</a>.
+                    Selecting the right width and casing matters more than choosing the biggest discount percentage.
+                </p>
+                <p>
+                    It also helps to keep a small maintenance kit for your
+                    <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Bikes</a>:
+                    spare valves, extra sealant, and a pressure gauge you trust. Small preparation keeps tubeless setups feeling reliable week after week.
+                </p>
+
+                <div class="highlight-box">
+                    <h3>Quick Take</h3>
+                    <p>If you are planning a tyre refresh, the tubeless bundle selection on <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Merlin Cycles</a> is a practical way to reduce costs while upgrading how your <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Bikes</a> ride and recover from punctures.</p>
+                </div>
+
+                <h3 id="section-4">Final Thoughts</h3>
+                <p>
+                    Tubeless is one of the few upgrades you feel on almost every ride: fewer flats, better grip at sensible pressures, and smoother comfort on rough surfaces. With savings up to 64%, these offers on
+                    <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Merlin Cycles</a>
+                    are timely for spring and summer mileage.
+                </p>
+                <p>
+                    Compare bundle contents carefully, choose a width that matches your routes, and your refreshed setup should keep your
+                    <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e9f0UzfcIrAzUZB9_akNdr7DX48LYAm2hJdJ9rs_biHiP_aG7okqBSK8wIdianPzZ4yWliTNzY1oTBxcXk_c&new=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="nofollow noopener">Bikes</a>
+                    rolling with less hassle for the months ahead.
+                </p>
+            </div>
+        `
     }
 };
 

@@ -1,6 +1,30 @@
 // Extended articles data for blog page
 const blogArticles = [
     {
+        id: 15,
+        title: "Merlin Cycles’ Tubeless Tyre Bundles – Save Up to 64% on Continental & Stans",
+        excerpt: "A practical look at Merlin Cycles tubeless tyre bundle deals, including Continental and Stans options that can cut setup costs fast.",
+        category: "Tech Reviews",
+        categorySlug: "tech-reviews",
+        image: "https://images.pexels.com/photos/1478442/pexels-photo-1478442.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop",
+        author: "Ethan Walker",
+        date: "April 17, 2026",
+        views: 0,
+        content: "Merlin Cycles is offering deep discounts on tubeless tyre bundles, making it easier to upgrade bikes with proven Continental and Stans combinations."
+    },
+    {
+        id: 14,
+        title: "Get Felt Breed 1.5 Advanced at Merlin Cycles – Save 53% on Gravel Bikes",
+        excerpt: "Why this Merlin Cycles deal on the Felt Breed 1.5 Advanced stands out for riders who want a fast, capable gravel bike at a reduced price.",
+        category: "Tech Reviews",
+        categorySlug: "tech-reviews",
+        image: "https://images.pexels.com/photos/100582/pexels-photo-100582.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop",
+        author: "Ethan Walker",
+        date: "March 23, 2026",
+        views: 0,
+        content: "The Felt Breed 1.5 Advanced offer at Merlin Cycles puts premium gravel bikes within reach, with a major 53% discount for value-focused riders."
+    },
+    {
         id: 13,
         title: "Makera 2025 Holiday Sale: The Last Great Sale of the Year",
         excerpt: "Why Makera’s 2025 Holiday bundles are a smart way to finally upgrade—or start—your home workshop.",
